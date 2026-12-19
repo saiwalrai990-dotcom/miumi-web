@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIUMI · Abrimos pronto</title>
+<meta name="claude:search" content="Página de próxima apertura de un sushi bar. Fondo azul marino con el logotipo animado, olas en movimiento y el aviso de que abre pronto. Debajo, dirección, horario, teléfono, WhatsApp e Instagram. Similar a una landing de coming soon.">
+<meta name="description" content="MIUMI, sushi bar en Bilbao. Abrimos pronto en la calle Máximo Aguirre, 1. Desayunos, sushi, ramen y copas de 8:00 a 22:00.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1E3A8A;--deep:#14213D;--rice:#F9F7F2;--red:#D9472B;--mist:#DCE3F5;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.55 Outfit,system-ui,sans-serif;background:var(--navy);color:#fff;overflow-x:clip}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:48px 20px 160px;overflow:hidden;text-align:center}
+.hero .inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:28px;max-width:760px}
+.logo{width:min(560px,86vw);height:auto;color:#fff;overflow:visible}
+.logo .letters{opacity:0;animation:rise .9s .1s ease-out forwards}
+.logo .bowl{opacity:0;animation:rise .9s .35s ease-out forwards}
+.logo .sticks{opacity:0;transform:translate(14px,-22px);animation:sticks .8s .9s cubic-bezier(.2,.8,.2,1) forwards}
+.logo .sun{opacity:0;transform-origin:300px 42px;animation:sun .7s 1.4s ease-out forwards,glow 4s 2.2s ease-in-out infinite}
+.logo .tag{opacity:0;animation:fade 1s 1.7s forwards;color:var(--mist)}
+.logo .w1{animation:drift 3.2s linear infinite}
+.logo .w2{animation:drift2 2.6s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes sticks{to{opacity:1;transform:none}}
+@keyframes sun{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+@keyframes glow{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@keyframes fade{to{opacity:1}}
+@keyframes drift{to{transform:translateX(-28px)}}
+@keyframes drift2{to{transform:translateX(20px)}}
+.soon{margin:0;font-weight:600;font-size:clamp(34px,7vw,56px);line-height:1.05;letter-spacing:.01em;opacity:0;animation:rise 1s 2s ease-out forwards}
+.sub{margin:0;font-size:clamp(16px,2.4vw,19px);font-weight:300;color:var(--mist);opacity:0;animation:rise 1s 2.3s ease-out forwards}
+.eu{font-size:14px;color:#AFC0EA;letter-spacing:.04em;opacity:0;animation:fade 1s 2.6s forwards}
+.sea{position:absolute;left:0;right:0;bottom:0;height:150px;pointer-events:none}
+.sea svg{position:absolute;left:0;width:200%;height:60px}
+.sea .a{bottom:70px;animation:sea 18s linear infinite;opacity:.35}
+.sea .b{bottom:38px;animation:sea 13s linear infinite reverse;opacity:.55}
+.sea .c{bottom:6px;animation:sea 9s linear infinite;opacity:.8}
+@keyframes sea{to{transform:translateX(-50%)}}
+.down{position:absolute;bottom:118px;left:50%;transform:translateX(-50%);z-index:2;font-size:13px;color:var(--mist);text-decoration:none;opacity:0;animation:fade 1s 3s forwards}
+</style>
+<section class="hero">
+  <div class="inner">
+    <svg class="logo" viewBox="128.0 1.0 344.1 181.0" role="img" aria-label="MIUMI sushi bar"><g class="letters"><path d="M133.96800000000002 140.0V66.888H143.952L173.59199999999998 114.312H167.872L197.40800000000002 66.888H207.392V140.0H193.352V91.12L196.05599999999998 91.952L175.464 125.024H165.89600000000002L145.304 91.952L148.112 91.12V140.0ZM222.368 140.0V66.888H236.512V140.0Z" fill="currentColor"/><path d="M363.488 140.0V66.888H373.472L403.11199999999997 114.312H397.392L426.928 66.888H436.912V140.0H422.872V91.12L425.576 91.952L404.984 125.024H395.416L374.824 91.952L377.632 91.12V140.0ZM451.888 140.0V66.888H466.032V140.0Z" fill="currentColor"/></g><g class="sticks"><path d="M322.43 80.46 L346.14 13.02 A3.30 3.30 0 0 0 339.86 10.98 L319.57 79.54 Z" fill="currentColor"/><path d="M331.37 80.61 L362.01 16.34 A3.30 3.30 0 0 0 355.99 13.66 L328.63 79.39 Z" fill="currentColor"/></g><g class="bowl"><path d="M 258 74 H 342 C 342 105 325 123.5 300 123.5 C 275 123.5 258 105 258 74 Z" fill="none" stroke="currentColor" stroke-width="14" stroke-linejoin="round"/><path d="M285 127 H315 L318.6 137.4 Q319.4 140 316.6 140 H283.4 Q280.6 140 281.4 137.4 Z" fill="currentColor"/><clipPath id="inside"><path d="M 268 83 H 332 C 332 102 318 114 300 114 C 282 114 268 102 268 83 Z"/></clipPath><g clip-path="url(#inside)"><g class="w1"><path d="M244 92.5 Q251.0 87.0 258 92.5 T272 92.5 T286 92.5 T300 92.5 T314 92.5 T328 92.5 T342 92.5 T356 92.5 T370 92.5 T384 92.5 T398 92.5 T412 92.5" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/></g><g class="w2"><path d="M238 105 Q243.0 100 248 105 T258 105 T268 105 T278 105 T288 105 T298 105 T308 105 T318 105 T328 105 T338 105 T348 105 T358 105 T368 105 T378 105" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/></g></g></g><circle class="sun" cx="300" cy="42" r="8" fill="#D9472B"/><g class="tag"><path d="M222.104 176.16Q220.776 176.16 219.848 175.68Q218.92 175.2 218.184 174.272L219.432 173.024Q219.89600000000002 173.696 220.536 174.072Q221.176 174.448 222.168 174.448Q223.096 174.448 223.648 174.06400000000002Q224.2 173.68 224.2 173.008Q224.2 172.448 223.91199999999998 172.096Q223.624 171.744 223.152 171.512Q222.68 171.28 222.11200000000002 171.096Q221.544 170.912 220.976 170.68Q220.408 170.448 219.93599999999998 170.096Q219.464 169.744 219.176 169.184Q218.888 168.624 218.888 167.76Q218.888 166.768 219.376 166.072Q219.864 165.376 220.696 165.00799999999998Q221.528 164.64 222.552 164.64Q223.656 164.64 224.52800000000002 165.072Q225.4 165.504 225.944 166.176L224.696 167.424Q224.216 166.88 223.696 166.61599999999999Q223.176 166.352 222.504 166.352Q221.672 166.352 221.2 166.688Q220.728 167.024 220.728 167.632Q220.728 168.144 221.01600000000002 168.45600000000002Q221.304 168.768 221.776 168.98399999999998Q222.248 169.2 222.816 169.392Q223.38400000000001 169.584 223.952 169.824Q224.52 170.064 224.99200000000002 170.44Q225.464 170.816 225.752 171.40800000000002Q226.04 172.0 226.04 172.896Q226.04 174.4 224.976 175.28Q223.912 176.16 222.104 176.16ZM240.2 176.16Q238.93599999999998 176.16 237.928 175.584Q236.92 175.008 236.33599999999998 174.008Q235.75199999999998 173.008 235.75199999999998 171.744V164.8H237.59199999999998V171.728Q237.59199999999998 172.544 237.93599999999998 173.144Q238.28 173.744 238.872 174.072Q239.464 174.4 240.2 174.4Q240.952 174.4 241.528 174.072Q242.10399999999998 173.744 242.44 173.144Q242.77599999999998 172.544 242.77599999999998 171.744V164.8H244.61599999999999V171.76Q244.61599999999999 173.024 244.04 174.01600000000002Q243.464 175.008 242.47199999999998 175.584Q241.48 176.16 240.2 176.16ZM258.03999999999996 176.16Q256.712 176.16 255.784 175.68Q254.85599999999997 175.2 254.11999999999998 174.272L255.36799999999997 173.024Q255.832 173.696 256.472 174.072Q257.11199999999997 174.448 258.104 174.448Q259.032 174.448 259.58399999999995 174.06400000000002Q260.13599999999997 173.68 260.13599999999997 173.008Q260.13599999999997 172.448 259.84799999999996 172.096Q259.56 171.744 259.08799999999997 171.512Q258.616 171.28 258.048 171.096Q257.47999999999996 170.912 256.912 170.68Q256.344 170.448 255.87199999999999 170.096Q255.39999999999998 169.744 255.11199999999997 169.184Q254.82399999999998 168.624 254.82399999999998 167.76Q254.82399999999998 166.768 255.31199999999998 166.072Q255.79999999999998 165.376 256.632 165.00799999999998Q257.464 164.64 258.488 164.64Q259.592 164.64 260.46399999999994 165.072Q261.33599999999996 165.504 261.88 166.176L260.632 167.424Q260.152 166.88 259.63199999999995 166.61599999999999Q259.11199999999997 166.352 258.44 166.352Q257.608 166.352 257.13599999999997 166.688Q256.664 167.024 256.664 167.632Q256.664 168.144 256.952 168.45600000000002Q257.23999999999995 168.768 257.712 168.98399999999998Q258.18399999999997 169.2 258.75199999999995 169.392Q259.32 169.584 259.888 169.824Q260.45599999999996 170.064 260.928 170.44Q261.4 170.816 261.688 171.40800000000002Q261.976 172.0 261.976 172.896Q261.976 174.4 260.912 175.28Q259.84799999999996 176.16 258.03999999999996 176.16ZM271.816 176.0V164.8H273.65599999999995V176.0ZM278.936 176.0V164.8H280.77599999999995V176.0ZM273.08 171.04V169.36H279.33599999999996V171.04ZM291.20799999999997 176.0V164.8H293.04799999999994V176.0ZM314.63199999999995 171.31199999999998Q314.11999999999995 171.31199999999998 313.7919999999999 170.968Q313.46399999999994 170.624 313.46399999999994 170.128Q313.46399999999994 169.61599999999999 313.7919999999999 169.27999999999997Q314.11999999999995 168.944 314.63199999999995 168.944Q315.14399999999995 168.944 315.472 169.27999999999997Q315.79999999999995 169.61599999999999 315.79999999999995 170.128Q315.79999999999995 170.624 315.472 170.968Q315.14399999999995 171.31199999999998 314.63199999999995 171.31199999999998ZM337.47999999999996 176.0V174.4H340.69599999999997Q341.5439999999999 174.4 342.0079999999999 173.872Q342.4719999999999 173.344 342.4719999999999 172.656Q342.4719999999999 172.192 342.2639999999999 171.792Q342.0559999999999 171.392 341.65599999999995 171.152Q341.256 170.912 340.69599999999997 170.912H337.47999999999996V169.312H340.4239999999999Q341.14399999999995 169.312 341.5759999999999 168.94400000000002Q342.0079999999999 168.576 342.0079999999999 167.856Q342.0079999999999 167.136 341.5759999999999 166.768Q341.14399999999995 166.4 340.4239999999999 166.4H337.47999999999996V164.8H340.4719999999999Q341.60799999999995 164.8 342.35999999999996 165.216Q343.11199999999997 165.632 343.47999999999996 166.288Q343.84799999999996 166.944 343.84799999999996 167.696Q343.84799999999996 168.576 343.35999999999996 169.248Q342.87199999999996 169.92 341.92799999999994 170.336L342.07199999999995 169.76Q343.12799999999993 170.192 343.7199999999999 170.976Q344.31199999999995 171.76 344.31199999999995 172.816Q344.31199999999995 173.68 343.8879999999999 174.4Q343.46399999999994 175.12 342.63999999999993 175.56Q341.8159999999999 176.0 340.61599999999993 176.0ZM336.21599999999995 176.0V164.8H338.0559999999999V176.0ZM353.33599999999996 176.0 357.94399999999996 164.8H359.22399999999993L363.79999999999995 176.0H361.8159999999999L358.2319999999999 166.928H358.90399999999994L355.28799999999995 176.0ZM355.60799999999995 173.84V172.24H361.5439999999999V173.84ZM374.664 171.248V169.728H377.496Q378.344 169.728 378.816 169.288Q379.28799999999995 168.848 379.28799999999995 168.064Q379.28799999999995 167.36 378.82399999999996 166.88Q378.35999999999996 166.4 377.51199999999994 166.4H374.664V164.8H377.592Q378.64799999999997 164.8 379.448 165.224Q380.248 165.648 380.688 166.37599999999998Q381.128 167.10399999999998 381.128 168.032Q381.128 169.008 380.688 169.728Q380.248 170.448 379.448 170.848Q378.64799999999997 171.248 377.592 171.248ZM373.4 176.0V164.8H375.23999999999995V176.0ZM379.544 176.0 375.62399999999997 171.136 377.33599999999996 170.512 381.864 176.0Z" fill="currentColor"/></g></svg>
+    <h1 class="soon">Abrimos pronto</h1>
+    <p class="sub">Sushi, ramen y cocina japonesa en el centro de Bilbao.<br>Del primer café de la mañana a la última copa de la noche.</p>
+    <span class="eu">Laster irekiko dugu</span>
+  </div>
+  <div class="sea" aria-hidden="true">
+    <svg class="a" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q37.5 10 75 30 T150 30 T225 30 T300 30 T375 30 T450 30 T525 30 T600 30 T675 30 T750 30 T825 30 T900 30 T975 30 T1050 30 T1125 30 T1200 30" fill="none" stroke="#fff" stroke-width="2"/></svg>
+    <svg class="b" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q50 6 100 30 T200 30 T300 30 T400 30 T500 30 T600 30 T700 30 T800 30 T900 30 T1000 30 T1100 30 T1200 30" fill="none" stroke="#fff" stroke-width="2"/></svg>
+    <svg class="c" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q30 14 60 30 T120 30 T180 30 T240 30 T300 30 T360 30 T420 30 T480 30 T540 30 T600 30 T660 30 T720 30 T780 30 T840 30 T900 30 T960 30 T1020 30 T1080 30 T1140 30 T1200 30" fill="none" stroke="#fff" stroke-width="2"/></svg>
+  </div>
+  <a class="down" href="#info">Dónde estamos ↓</a>
+</section>
+
+<style>
+.info{background:var(--rice);color:var(--deep);padding:72px 20px 80px}
+.wrap{max-width:1080px;margin:0 auto}
+.info h2{margin:0 0 8px;font-size:clamp(28px,4.5vw,40px);line-height:1.1;font-weight:600;color:var(--navy)}
+.info .lead{margin:0 0 40px;color:#4A5468;font-size:17px;max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.card{background:#fff;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:6px;border:1px solid #E7E1D5}
+.card .k{font-size:13px;color:#4A5468}
+.card .v{font-size:19px;font-weight:600;color:var(--navy);line-height:1.3}
+.card .s{font-size:15px;color:#4A5468}
+.card .dot{width:10px;height:10px;border-radius:50%;background:var(--red);margin-bottom:8px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:500;font-size:16px;text-decoration:none;background:var(--navy);color:#fff;transition:transform .15s}
+.btn.alt{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+</style>
+<section class="info" id="info">
+  <div class="wrap">
+    <h2>Te esperamos en Máximo Aguirre</h2>
+    <p class="lead">Estamos preparando el local. Muy pronto: desayunos, sushi, ramen, cocina al wok y copas, para tomar aquí, recoger o pedir a domicilio.</p>
+    <div class="cards">
+      <div class="card"><span class="dot"></span><span class="k">Dirección</span><span class="v">Calle Máximo Aguirre, 1</span><span class="s">48011 Bilbao, Bizkaia</span></div>
+      <div class="card"><span class="dot"></span><span class="k">Horario</span><span class="v">Todos los días</span><span class="s">De 8:00 a 22:00</span></div>
+      <div class="card"><span class="dot"></span><span class="k">Teléfono y WhatsApp</span><span class="v">688 73 45 14</span><span class="s">Reservas y pedidos</span></div>
+      <div class="card"><span class="dot"></span><span class="k">Síguenos</span><span class="v">@miumi</span><span class="s">Novedades y fecha de apertura</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Calle+M%C3%A1ximo+Aguirre+1%2C+48011+Bilbao">Cómo llegar</a>
+      <a class="btn alt" href="https://wa.me/34688734514">WhatsApp</a>
+      <a class="btn alt" href="tel:+34688734514">Llamar</a>
+      <a class="btn alt" href="https://www.instagram.com/miumi/">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:var(--mist);padding:28px 20px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<footer><div class="wrap"><span>MIUMI · Sushi bar · Bilbao</span><span>miumi.es</span></div></footer>
+
+</body>
+</html>
